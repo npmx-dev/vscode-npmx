@@ -62,7 +62,8 @@ jobs:
       - name: Publish Zed Extension
         uses: huacnlee/zed-extension-action@8cd592a0d24e1e41157740f1a529aeabddc88a1b # v2.0.0
         with:
-          extension-name: npmx
+          extension-name: npmx-language-server
+          tag: v${{ steps.version.outputs.version }}
           push-to: 9romise/zed-extensions
         env:
           COMMITTER_TOKEN: ${{ secrets.COMMITTER_TOKEN }}

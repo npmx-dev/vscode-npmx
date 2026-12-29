@@ -15,12 +15,12 @@ This extension runs the `npmx-language-server` — the same language server used
 
 ## Settings
 
-Settings under `lsp.npmx.settings` are forwarded to the language server as `npmx` workspace configuration. Use scoped npmx settings without the leading `npmx.` prefix:
+Settings under `lsp.npmx-language-server.settings` are forwarded to the language server as `npmx` workspace configuration. Use scoped npmx settings without the leading `npmx.` prefix:
 
 ```json
 {
   "lsp": {
-    "npmx": {
+    "npmx-language-server": {
       "settings": {
         "hover": {
           "enabled": true
@@ -49,7 +49,7 @@ To override the language server command (e.g. for local development):
 ```json
 {
   "lsp": {
-    "npmx": {
+    "npmx-language-server": {
       "binary": {
         "path": "node",
         "arguments": [
@@ -65,7 +65,7 @@ To override the language server command (e.g. for local development):
 ## Local Development
 
 1. Build the language server from the repo root with `pnpm build`.
-2. Configure `lsp.npmx.binary` in Zed settings pointing to the local build (see above).
+2. Configure `lsp.npmx-language-server.binary` in Zed settings pointing to the local build (see above).
 3. Install `extensions/zed` as a dev extension in Zed.
 
 ## Publishing
