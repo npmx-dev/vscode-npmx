@@ -40,7 +40,7 @@
 ## Editor Support
 
 - **VS Code** &ndash; Primary extension package with hover, completion, diagnostics, document links, catalog decorations, code actions, and commands.
-- **Zed** &ndash; In-repo development extension using the same language server over stdio. It supports the shared LSP features and forwards `lsp.npmx.settings` as `npmx` workspace configuration.
+- **Zed** &ndash; In-repo development extension using the same language server over stdio. It supports the shared LSP features and forwards `lsp.npmx-language-server.settings` as `npmx` workspace configuration.
 
 ## Related
 
